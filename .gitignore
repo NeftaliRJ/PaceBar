@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+PaceBar.app/
+.DS_Store
+*.xcuserdata
+*.xcworkspace
+DerivedData/
